@@ -1,0 +1,20 @@
+[
+  {
+    "account_id": "ACC001",
+    "customer_id": "CUST001",
+    "status": "active",
+    "segment": "consumer"
+  },
+  {
+    "account_id": "ACC002",
+    "customer_id": "CUST002",
+    "status": "active",
+    "segment": "consumer"
+  },
+  {
+    "account_id": "ACC003",
+    "customer_id": "CUST003",
+    "status": "active",
+    "segment": "small_business"
+  }
+]

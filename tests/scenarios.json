@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_id": "SC001",
+    "input": "My internet has been down for three days. I already complained twice.",
+    "customer_id": "CUST001",
+    "expected_category": "network_connectivity"
+  },
+  {
+    "scenario_id": "SC002",
+    "input": "My bill is much higher this month. Why?",
+    "customer_id": "CUST001",
+    "expected_category": "billing"
+  },
+  {
+    "scenario_id": "SC003",
+    "input": "My broadband upgrade has not been activated.",
+    "customer_id": "CUST002",
+    "expected_category": "service_activation"
+  },
+  {
+    "scenario_id": "SC004",
+    "input": "I need help.",
+    "customer_id": null,
+    "expected_category": "unknown"
+  }
+]

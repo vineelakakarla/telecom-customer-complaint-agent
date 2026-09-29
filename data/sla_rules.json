@@ -1,0 +1,14 @@
+{
+  "high": {
+    "initial_response_hours": 4,
+    "target_resolution_hours": 24
+  },
+  "medium": {
+    "initial_response_hours": 8,
+    "target_resolution_hours": 48
+  },
+  "low": {
+    "initial_response_hours": 24,
+    "target_resolution_hours": 72
+  }
+}

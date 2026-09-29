@@ -1,0 +1,1 @@
+# SLA Rules\nTargets are stored in data/sla_rules.json. The prototype reports configured targets only; it does not calculate contractual breach.\n

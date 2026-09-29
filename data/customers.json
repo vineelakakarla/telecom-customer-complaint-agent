@@ -1,0 +1,23 @@
+[
+  {
+    "customer_id": "CUST001",
+    "name": "Arun Kumar",
+    "account_id": "ACC001",
+    "contact_preference": "email",
+    "region": "HYD"
+  },
+  {
+    "customer_id": "CUST002",
+    "name": "Priya Sharma",
+    "account_id": "ACC002",
+    "contact_preference": "sms",
+    "region": "HYD"
+  },
+  {
+    "customer_id": "CUST003",
+    "name": "Maya Rao",
+    "account_id": "ACC003",
+    "contact_preference": "email",
+    "region": "BLR"
+  }
+]

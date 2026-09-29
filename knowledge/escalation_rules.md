@@ -1,0 +1,1 @@
+# Escalation Rules\nConsider escalation for repeated unresolved complaints, high-priority concerns, insufficient evidence, or actions requiring authorization. Include evidence and prior complaint references.\n
