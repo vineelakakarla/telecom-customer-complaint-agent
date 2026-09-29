@@ -1,0 +1,32 @@
+[
+  {
+    "complaint_id": "CMP001",
+    "customer_id": "CUST001",
+    "service_id": "SVC001",
+    "category": "network_connectivity",
+    "description": "Internet has been down for three days.",
+    "created_on": "2026-09-26",
+    "status": "open",
+    "priority": "high"
+  },
+  {
+    "complaint_id": "CMP002",
+    "customer_id": "CUST001",
+    "service_id": "SVC001",
+    "category": "network_connectivity",
+    "description": "Internet connection is not working.",
+    "created_on": "2026-09-25",
+    "status": "closed",
+    "priority": "high"
+  },
+  {
+    "complaint_id": "CMP003",
+    "customer_id": "CUST002",
+    "service_id": "SVC003",
+    "category": "service_activation",
+    "description": "Requested service upgrade has not been activated.",
+    "created_on": "2026-09-27",
+    "status": "open",
+    "priority": "medium"
+  }
+]

@@ -1,0 +1,1 @@
+# Service Activation\nCheck account and service state. Order lifecycle data is not modeled, so do not claim an activation order completed without evidence.\n

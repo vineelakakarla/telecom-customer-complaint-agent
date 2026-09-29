@@ -1,0 +1,38 @@
+[
+  {
+    "service_id": "SVC001",
+    "account_id": "ACC001",
+    "service_type": "broadband",
+    "plan": "Fiber 200",
+    "status": "down",
+    "region": "HYD",
+    "activated_on": "2025-06-10"
+  },
+  {
+    "service_id": "SVC002",
+    "account_id": "ACC001",
+    "service_type": "mobile",
+    "plan": "Unlimited 5G",
+    "status": "active",
+    "region": "HYD",
+    "activated_on": "2025-03-15"
+  },
+  {
+    "service_id": "SVC003",
+    "account_id": "ACC002",
+    "service_type": "broadband",
+    "plan": "Fiber 100",
+    "status": "active",
+    "region": "HYD",
+    "activated_on": "2025-01-20"
+  },
+  {
+    "service_id": "SVC004",
+    "account_id": "ACC003",
+    "service_type": "mobile",
+    "plan": "Business 5G",
+    "status": "active",
+    "region": "BLR",
+    "activated_on": "2025-04-03"
+  }
+]

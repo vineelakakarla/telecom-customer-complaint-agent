@@ -1,0 +1,1 @@
+# Complaint Handling\nClassify the main concern. Ask for customer/service details when missing. Separate confirmed data, possible explanation, and next action. Never invent facts.\n

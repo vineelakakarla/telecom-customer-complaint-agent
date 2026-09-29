@@ -1,0 +1,1 @@
+# Network Troubleshooting\nCheck customer/account, service state, matching region/type incidents, and prior complaints. Treat an incident as matching evidence, not proof of an individual root cause.\n
