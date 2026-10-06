@@ -1,1 +1,7 @@
-__pycache__/\n*.py[cod]\n.venv/\n.env\n.pytest_cache/\n.streamlit/secrets.toml\n
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/complaints.db
+.streamlit/secrets.toml

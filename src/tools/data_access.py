@@ -1,14 +1,10 @@
-"""Shared JSON reader for synthetic project data."""
 import json
+import os
 from pathlib import Path
-from typing import Any
 
-# src/tools/data_access.py -> repository root -> data directory
-DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = ROOT / "data"
 
-
-def load_data(filename: str) -> Any:
-    """Load and parse a JSON dataset."""
-    path = DATA_DIR / filename
-    with path.open("r", encoding="utf-8") as file:
-        return json.load(file)
+def load_data(filename: str):
+    with (DATA_DIR / filename).open(encoding="utf-8") as f:
+        return json.load(f)
