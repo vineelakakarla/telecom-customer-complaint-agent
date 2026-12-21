@@ -6,7 +6,7 @@ import requests
 def investigate_billing(customer_id: str, complaint: str) -> dict:
     """Call Project 1 if configured; otherwise return a labeled demo result."""
     base = os.getenv("PROJECT1_BILLING_API_URL", "").strip()
-    path = os.getenv("PROJECT1_BILLING_API_PATH", "/billing/investigate")
+    path = os.getenv("PROJECT1_BILLING_API_PATH", "/chat")
     if not base:
         return {"mode": "demo_mock",
                 "finding": "Project 1 billing agent is not connected yet.",
